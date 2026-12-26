@@ -4,34 +4,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="styles/styles.css">
   
   <title>Frontend Mentor | Order summary card</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
 <body>
+  <main class="card">
+      <img class="card-hero" src="images/illustration-hero.svg" alt="" aria-hidden="true">
+      <div class="card-content">
+        <h1>Order Summary</h1>
+        <p class="card-description">You can now listen to millions of songs, audiobooks, and podcasts on any 
+        device anywhere you like!</p>
 
-  Order Summary
-
-  You can now listen to millions of songs, audiobooks, and podcasts on any 
-  device anywhere you like!
-
-  Annual Plan
-  $59.99/year
-
-  Change
-
-  Proceed to Payment
-  Cancel Order
+        <div class="payment-plan">
+          <img src="images/icon-music.svg" alt="" aria-hidden="true">
+          <div class="payment-plan-details">
+            <h2>Annual Plan</h2>
+            <p>$59.99/year</p>
+          </div>
+          <a href="#">Change</a>
+        </div>
+          
+        <button class="btn-primary" type="button">Proceed to Payment</button>
+        <a class="btn-cancel" href="#">Cancel Order</a>
+        </article>
+      </div>
+    </main>
   
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
+    Coded by <a href="https://x.com/DA_IsaacUdofia">Isaac Udofia</a>.
   </footer>
 </body>
 </html>
